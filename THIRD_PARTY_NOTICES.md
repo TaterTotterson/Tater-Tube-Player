@@ -1,8 +1,8 @@
 # Third-party notices
 
-Tater Tube Player is licensed under Apache-2.0. The following components are
-not relicensed by that license. The exact versions and complete dependency list
-for a binary release are recorded in the SBOM shipped with that release.
+Tater Tube Player is distributed under [AGPL-3.0-only](LICENSE). The
+components listed here retain their respective licenses. The exact versions and
+complete dependencies for a binary release are recorded in its SBOM.
 
 ## Qt
 
@@ -76,8 +76,7 @@ matching `icu4c-73_2-src.tgz` upstream source archive.
 ## mpv
 
 The Linux release launches mpv as a separate program for native video
-output, hardware decoding, subtitle rendering, and HDMI audio passthrough. It
-is not linked into the Apache-licensed Tater Tube Player executable.
+output, hardware decoding, subtitle rendering, and HDMI audio passthrough.
 
 The release builds mpv 0.40.0 from its pinned upstream source archive with
 Meson's `-Dgpl=false` option. GPL-only paths, including mpv's own X11 video
@@ -137,8 +136,10 @@ runtime dependency scan. The release bundle includes those records under
 The Google TV and Android TV client uses AndroidX, Compose for TV, AndroidX
 Media3, Kotlin, Kotlin coroutines, Coil, OkHttp, Okio, and their transitive
 runtime components. These projects are distributed under the Apache License
-2.0. The Google TV release records must retain the exact Gradle dependency
-report and generated notices for the version being shipped.
+2.0. The Gradle wrapper is also distributed under Apache-2.0. The
+Apache license text is included with the source and Linux bundle. The Google
+TV release records must retain the exact Gradle dependency report and generated
+notices for the version being shipped.
 
 - AndroidX and Media3: https://developer.android.com/jetpack/androidx
 - Kotlin and coroutines: https://kotlinlang.org/

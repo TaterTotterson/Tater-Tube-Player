@@ -1,7 +1,7 @@
 # Dependency and asset policy
 
-The Tater Tube Player keeps a substantially simpler distribution record than
-the existing GPL Tater Tube client.
+Tater Tube Player records the licenses and corresponding source for the
+components shipped on each platform.
 
 ## Rules
 
@@ -49,8 +49,8 @@ preserves each matching upstream archive together with the signed Debian
 source descriptor and full Debian source delta, including libplacebo's LGPL
 corresponding source and Debian build-system patch.
 
-The application source is offered under Apache-2.0. This does not replace or
-weaken the separate LGPL obligations for Qt, FFmpeg, or mpv.
+The application source is offered under [AGPL-3.0-only](../LICENSE). Qt,
+FFmpeg, and mpv retain their applicable LGPL licenses and source requirements.
 
 Apple TV is a native SwiftUI/AVKit client and does not distribute Qt. Google TV
 is a native Kotlin/Compose TV/Media3 client and does not distribute Qt or mpv.

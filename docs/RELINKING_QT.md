@@ -26,6 +26,5 @@ bundle directory. No license key or Tater-controlled signature is required to
 run a build with compatible modified Qt libraries. Experimentation should be
 done in a separate writable copy so the installed application remains intact.
 
-ABI-incompatible Qt changes may require rebuilding the Apache-2.0 application
-from the published source. This source availability is intentional and is part
-of the release's relinking path.
+ABI-incompatible Qt changes may require rebuilding Tater Tube Player from
+the published source.

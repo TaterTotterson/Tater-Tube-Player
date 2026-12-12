@@ -4,6 +4,10 @@ The complete Tater Tube Player source is published at:
 
 https://github.com/TaterTotterson/Tater-Tube-Player
 
+For binary releases under AGPL-3.0-only, include the license and applicable
+notices. Identify the exact revision and tell recipients where to get the
+corresponding source, including the scripts needed to build that version.
+
 Each Linux build is made from a tagged revision. The matching GitHub release
 must contain:
 

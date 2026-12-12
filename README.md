@@ -207,9 +207,10 @@ and product behavior while using each platform's native media framework.
 
 ## License
 
-Tater Tube Player is open-source software licensed under the
-[Apache License 2.0](LICENSE). The Tater Tube name, logo, and mascot remain
-protected brand identifiers; see [TRADEMARKS.md](TRADEMARKS.md).
+Tater Tube Player is licensed under the [GNU Affero General Public License
+v3.0](LICENSE) (AGPL-3.0-only). Versions already released under Apache 2.0
+remain available under those terms. See [TRADEMARKS.md](TRADEMARKS.md) for use of the
+Tater Tube name, logo, and mascot.
 
 Linux release builds dynamically link Qt under LGPLv3. Qt, FFmpeg, SDL, mpv,
 and other third-party components retain their respective licenses. The native

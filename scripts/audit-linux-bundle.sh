@@ -39,6 +39,7 @@ for tater_required in \
     licenses/NOTICE \
     licenses/PRIVACY.md \
     licenses/THIRD_PARTY_NOTICES.md \
+    licenses/Apache-2.0.txt \
     licenses/LGPL-3.0-only.txt \
     licenses/GPL-3.0-only.txt \
     licenses/LGPL-2.1-or-later.txt \
